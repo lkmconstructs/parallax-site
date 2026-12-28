@@ -372,8 +372,6 @@ function ParallaxProduct() {
               <span key={id} onClick={() => scrollTo(id)} style={{ fontSize: 13, color: C.textMuted, cursor: "pointer", fontWeight: 500, transition: "color 0.2s" }}
                 onMouseEnter={e => e.target.style.color = C.text} onMouseLeave={e => e.target.style.color = C.textMuted}>{label}</span>
             ))}
-            {!isMobile && <a href="https://demo.parallax-ai.net" target="_blank" rel="noopener noreferrer" style={{ fontSize: 13, color: C.cyan, cursor: "pointer", fontWeight: 600, textDecoration: "none", transition: "color 0.2s" }}
-              onMouseEnter={e => e.target.style.color = C.text} onMouseLeave={e => e.target.style.color = C.cyan}>Try It Live</a>}
             <button onClick={() => scrollTo("access")} style={{
               background: `linear-gradient(135deg, ${C.green}, #34d399)`, color: "#0a0c14",
               border: "none", borderRadius: 7, padding: "8px 18px", fontSize: 13, fontWeight: 700, cursor: "pointer",
@@ -406,14 +404,6 @@ function ParallaxProduct() {
               <a href="https://doi.org/10.5281/zenodo.19042347" target="_blank" rel="noopener noreferrer" style={{ color: C.cyan, textDecoration: "none", borderBottom: `1px solid ${C.cyan}40` }}>Read the benchmarks →</a>
             </p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
-              <a href="https://demo.parallax-ai.net" target="_blank" rel="noopener noreferrer" style={{
-                display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none",
-                background: `linear-gradient(135deg, ${C.green}, #34d399)`, color: "#0a0c14",
-                border: "none", borderRadius: 8, padding: "13px 26px", fontSize: 15, fontWeight: 700, cursor: "pointer",
-                boxShadow: `0 2px 24px ${C.brandGlow}`,
-              }}>
-                <LIcon name="zap" size={16} color="#0a0c14" /> Try It Live
-              </a>
               <button onClick={() => scrollTo("demo")} style={{
                 display: "inline-flex", alignItems: "center", gap: 8,
                 background: "transparent", color: C.textSoft, border: `1px solid ${C.borderLight}`,
@@ -867,22 +857,9 @@ function ParallaxProduct() {
             position: "relative", overflow: "hidden",
           }}>
             <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg, transparent, ${C.green}60, ${C.cyan}40, transparent)` }} />
-            <h2 style={{ fontSize: 30, fontWeight: 800, margin: "0 0 14px", letterSpacing: "-0.02em" }}>See it for yourself</h2>
-            <p style={{ fontSize: 15, color: C.textMuted, margin: "0 0 10px", maxWidth: 480, marginLeft: "auto", marginRight: "auto", lineHeight: 1.6 }}>
-              Try Parallax live. 15 free prompts. No credit card. See the difference in real time.
-            </p>
-            <div style={{ margin: "24px 0 36px" }}>
-              <a href="https://demo.parallax-ai.net" target="_blank" rel="noopener noreferrer" style={{
-                display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none",
-                background: `linear-gradient(135deg, ${C.green}, #34d399)`, color: "#0a0c14",
-                border: "none", borderRadius: 8, padding: "14px 28px", fontSize: 15, fontWeight: 700, cursor: "pointer",
-                boxShadow: `0 2px 24px ${C.brandGlow}`,
-              }}>
-                <LIcon name="zap" size={16} color="#0a0c14" /> Try It Live
-              </a>
-            </div>
+            <h2 style={{ fontSize: 30, fontWeight: 800, margin: "0 0 14px", letterSpacing: "-0.02em" }}>Get early access</h2>
             <div style={{ width: 60, height: 1, background: C.border, margin: "0 auto 28px" }} />
-            <p style={{ fontSize: 13, color: C.textDim, margin: "0 0 8px" }}>Or join the waitlist for full access:</p>
+            <p style={{ fontSize: 13, color: C.textDim, margin: "0 0 8px" }}>Join the waitlist for full access:</p>
             <p style={{ fontSize: 12, color: C.textDim, margin: "0 0 20px" }}>
               Early access members get priority onboarding and a say in what ships first.
             </p>
